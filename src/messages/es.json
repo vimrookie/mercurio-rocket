@@ -20,8 +20,8 @@
   },
   "hero": {
     "badge": "Para negocios que cobran por Yape y Plin",
-    "title": "Sabe quién te pagó",
-    "titleHighlight": "sin revisar tu Yape uno por uno",
+    "title": "Controla tus cobros",
+    "titleHighlight": "sin revisar tu Yape uno por uno.",
     "subtitle": "Tus clientes te pagan por Yape, Plin o transferencia. Tú reenvías el comprobante por WhatsApp y Mercurio lo lee, lo registra y te muestra",
     "subtitleHighlight": "quién te pagó y quién te debe.",
     "startFree": "Comenzar gratis",
@@ -47,12 +47,11 @@
     "plinBbva": "Plin · BBVA",
     "plinInterbank": "Plin · Interbank",
     "plinScotiabank": "Plin · Scotiabank",
-    "bcp": "Transferencias BCP",
-    "binance": "Binance"
+    "bcp": "Transferencias BCP"
   },
   "useCases": {
     "sectionTitle": "Hecho para quien cobra por Yape y Plin",
-    "sectionSubtitle": "Si recibes pagos de varias personas, Mercurio te ahorra el control a mano.",
+    "sectionSubtitle": "Si recibes pagos de varias personas, olvídate de anotarlos a mano: Mercurio lo hace por ti.",
     "rentals": "Alquileres",
     "rentalsDesc": "Departamentos, cuartos y locales. Sabe qué inquilino pagó este mes y quién está atrasado.",
     "classes": "Clases y academias",
@@ -143,7 +142,7 @@
     "q2": "¿Mis clientes tienen que instalar algo o registrarse?",
     "a2": "No. Ellos pagan como siempre. Solo tú usas Mercurio, reenviando los comprobantes que ya te llegan.",
     "q3": "¿Qué comprobantes puede leer Mercurio?",
-    "a3": "Capturas de Yape, Plin (BBVA, Interbank y Scotiabank), transferencias BCP y Binance, en imagen o PDF. Puedes enviarlas por WhatsApp o subirlas desde el panel.",
+    "a3": "Capturas de Yape, Plin (BBVA, Interbank y Scotiabank) y transferencias BCP, en imagen o PDF. Puedes enviarlas por WhatsApp o subirlas desde el panel.",
     "q4": "¿Qué pasa si el comprobante no muestra el nombre del cliente?",
     "a4": "Al reenviarlo, escribe el nombre corto que definiste para ese cobro, por ejemplo “lucia”, y Mercurio lo asigna ahí. Si un pago queda sin asignar, lo asignas tú con un clic desde el panel.",
     "q5": "¿Para qué tipo de negocio sirve?",
@@ -169,7 +168,7 @@
     "stat3Label": "al mes en Pro"
   },
   "footer": {
-    "tagline": "Control de cobros por Yape, Plin y BCP. Sabe quién te pagó.",
+    "tagline": "Control de cobros por Yape, Plin y BCP. Todos tus pagos, sin revisarlos uno por uno.",
     "productTitle": "Producto",
     "companyTitle": "Empresa",
     "legalTitle": "Legal",
