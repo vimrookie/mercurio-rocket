@@ -47,12 +47,11 @@
     "plinBbva": "Plin · BBVA",
     "plinInterbank": "Plin · Interbank",
     "plinScotiabank": "Plin · Scotiabank",
-    "bcp": "BCP transfers",
-    "binance": "Binance"
+    "bcp": "BCP transfers"
   },
   "useCases": {
     "sectionTitle": "Built for anyone paid by Yape and Plin",
-    "sectionSubtitle": "If many people pay you, Mercurio saves you the manual tracking.",
+    "sectionSubtitle": "If many people pay you, forget writing them down by hand: Mercurio does it for you.",
     "rentals": "Rentals",
     "rentalsDesc": "Apartments, rooms and shops. Know which tenant paid this month and who is late.",
     "classes": "Classes and academies",
@@ -143,7 +142,7 @@
     "q2": "Do my customers need to install anything or sign up?",
     "a2": "No. They pay as usual. Only you use Mercurio, by forwarding the receipts you already get.",
     "q3": "Which receipts can Mercurio read?",
-    "a3": "Screenshots from Yape, Plin (BBVA, Interbank and Scotiabank), BCP transfers and Binance, as images or PDFs. You can send them on WhatsApp or upload them in the dashboard.",
+    "a3": "Screenshots from Yape, Plin (BBVA, Interbank and Scotiabank) and BCP transfers, as images or PDFs. You can send them on WhatsApp or upload them in the dashboard.",
     "q4": "What if the receipt doesn’t show the customer’s name?",
     "a4": "When you forward it, type the short name you set for that payment, for example “lucia”, and Mercurio assigns it there. If a payment stays unassigned, you assign it in one click from the dashboard.",
     "q5": "What kind of business is it for?",
@@ -169,7 +168,7 @@
     "stat3Label": "a month for Pro"
   },
   "footer": {
-    "tagline": "Payment tracking for Yape, Plin and BCP. Know who paid you.",
+    "tagline": "Payment tracking for Yape, Plin and BCP. All your payments, without checking them one by one.",
     "productTitle": "Product",
     "companyTitle": "Company",
     "legalTitle": "Legal",

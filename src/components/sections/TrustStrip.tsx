@@ -15,7 +15,6 @@ const RECEIPT_KEYS = [
   'receipts.plinInterbank',
   'receipts.plinScotiabank',
   'receipts.bcp',
-  'receipts.binance',
 ] as const;
 
 const TrustStrip: React.FC = () => {
